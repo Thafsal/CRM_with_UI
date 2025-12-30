@@ -1,0 +1,1 @@
+Run backend and frontend separately. Edit backend/.env for MongoDB.

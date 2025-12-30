@@ -1,0 +1,1 @@
+module.exports = require('mongoose').model('Customer', new (require('mongoose')).Schema({name:String,email:String,phone:String}));

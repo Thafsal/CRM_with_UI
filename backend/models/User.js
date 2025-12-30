@@ -1,0 +1,1 @@
+module.exports = require('mongoose').model('User', new (require('mongoose')).Schema({email:String,password:String}));
